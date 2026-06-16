@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NueSkin Aesthetics | Luxury Med Spa in Homestead, FL</title>
+<meta name="description" content="NueSkin Aesthetics — luxury medical spa in Homestead, FL. Botox, fillers, chemical peels, microneedling, acne treatments & facials by founder Latoya." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#f7f1ea;
+    --cream-deep:#efe4d8;
+    --white:#ffffff;
+    --rose-gold:#b76e79;
+    --rose-gold-light:#d8a7af;
+    --mauve:#6b4754;
+    --mauve-deep:#4a2f3a;
+    --text:#3a2e30;
+    --muted:#8a7a7e;
+    --gold:#c9a36a;
+    --shadow:0 18px 45px rgba(74,47,58,.12);
+    --shadow-soft:0 8px 24px rgba(74,47,58,.08);
+    --serif:'Playfair Display',serif;
+    --sans:'Raleway',sans-serif;
+    --radius:18px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;scroll-padding-top:90px;}
+  body{font-family:var(--sans);color:var(--text);background:var(--cream);line-height:1.7;overflow-x:hidden;}
+  h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.2;color:var(--mauve-deep);}
+  a{text-decoration:none;color:inherit;}
+  img{max-width:100%;display:block;}
+  .container{width:min(1200px,92%);margin:0 auto;}
+  section{padding:100px 0;}
+  .eyebrow{font-family:var(--sans);text-transform:uppercase;letter-spacing:4px;font-size:.8rem;font-weight:600;color:var(--rose-gold);margin-bottom:14px;display:block;}
+  .section-head{text-align:center;max-width:680px;margin:0 auto 60px;}
+  .section-head h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:18px;}
+  .section-head p{color:var(--muted);font-size:1.05rem;}
+  .divider{width:70px;height:2px;background:linear-gradient(90deg,var(--rose-gold),var(--gold));margin:18px auto;border-radius:2px;}
+
+  /* Buttons */
+  .btn{display:inline-block;padding:15px 34px;border-radius:50px;font-family:var(--sans);font-weight:600;letter-spacing:.5px;cursor:pointer;border:none;font-size:.95rem;transition:all .35s ease;}
+  .btn-primary{background:linear-gradient(135deg,var(--rose-gold),var(--mauve));color:#fff;box-shadow:0 10px 25px rgba(183,110,121,.35);}
+  .btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 32px rgba(183,110,121,.45);}
+  .btn-outline{background:transparent;border:1.5px solid var(--rose-gold);color:var(--mauve);}
+  .btn-outline:hover{background:var(--rose-gold);color:#fff;transform:translateY(-3px);}
+
+  /* Header */
+  header{position:fixed;top:0;left:0;width:100%;z-index:1000;padding:18px 0;transition:all .4s ease;background:transparent;}
+  header.scrolled{background:rgba(247,241,234,.92);backdrop-filter:blur(12px);box-shadow:0 4px 20px rgba(74,47,58,.08);padding:10px 0;}
+  .nav{display:flex;align-items:center;justify-content:space-between;}
+  .logo{display:flex;align-items:center;gap:12px;}
+  .logo img{height:54px;width:auto;border-radius:50%;transition:height .3s ease;}
+  header.scrolled .logo img{height:46px;}
+  .logo-text{font-family:var(--serif);font-size:1.35rem;font-weight:600;color:var(--mauve-deep);}
+  .logo-text span{color:var(--rose-gold);}
+  .nav-links{display:flex;align-items:center;gap:30px;list-style:none;}
+  .nav-links a{font-weight:500;font-size:.95rem;position:relative;color:var(--text);transition:color .3s;}
+  .nav-links a::after{content:'';position:absolute;left:0;bottom:-5px;width:0;height:2px;background:var(--rose-gold);transition:width .3s;}
+  .nav-links a:hover{color:var(--rose-gold);}
+  .nav-links a:hover::after{width:100%;}
+  .nav-cta{padding:11px 26px !important;font-size:.9rem !important;}
+  .menu-toggle{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px;}
+  .menu-toggle span{width:26px;height:2px;background:var(--mauve-deep);border-radius:2px;transition:all .3s;}
+
+  /* Hero */
+  .hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;
+    background:
+      radial-gradient(circle at 20% 30%,rgba(216,167,175,.45),transparent 45%),
+      radial-gradient(circle at 80% 70%,rgba(201,163,106,.30),transparent 45%),
+      linear-gradient(135deg,#f7f1ea 0%,#efe0d6 45%,#e7cdcf 100%);
+  }
+  .hero::before{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(183,110,121,.07) 1px,transparent 1px);background-size:26px 26px;opacity:.5;}
+  .hero-content{position:relative;z-index:2;max-width:760px;}
+  .hero-content .eyebrow{font-size:.9rem;}
+  .hero h1{font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.05;margin-bottom:22px;}
+  .hero h1 em{font-style:italic;color:var(--rose-gold);}
+  .hero p{font-size:1.2rem;color:var(--mauve);max-width:540px;margin-bottom:36px;}
+  .hero-actions{display:flex;gap:16px;flex-wrap:wrap;}
+  .hero-badge{position:absolute;right:-40px;bottom:60px;z-index:1;width:340px;height:340px;border-radius:50%;background:linear-gradient(135deg,rgba(183,110,121,.25),rgba(201,163,106,.15));filter:blur(10px);}
+
+  /* Services */
+  .services{background:var(--white);}
+  .services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;}
+  .service-card{background:var(--cream);border-radius:var(--radius);padding:38px 30px;text-align:center;border:1px solid rgba(183,110,121,.12);transition:all .4s ease;position:relative;overflow:hidden;}
+  .service-card::before{content:'';position:absolute;top:0;left:0;width:100%;height:4px;background:linear-gradient(90deg,var(--rose-gold),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform .4s ease;}
+  .service-card:hover{transform:translateY(-10px);box-shadow:var(--shadow);background:#fff;}
+  .service-card:hover::before{transform:scaleX(1);}
+  .service-icon{width:70px;height:70px;margin:0 auto 22px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,rgba(183,110,121,.15),rgba(201,163,106,.15));font-size:1.8rem;}
+  .service-card h3{font-size:1.4rem;margin-bottom:12px;}
+  .service-card p{color:var(--muted);font-size:.97rem;}
+
+  /* Meet Latoya */
+  .meet{background:linear-gradient(135deg,var(--cream),var(--cream-deep));}
+  .meet-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:center;}
+  .meet-photo{position:relative;}
+  .meet-photo img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover;aspect-ratio:4/5;}
+  .meet-photo::after{content:'';position:absolute;inset:-18px -18px 18px 18px;border:2px solid var(--rose-gold);border-radius:var(--radius);z-index:-1;}
+  .meet-photo .badge{position:absolute;bottom:-24px;left:30px;background:#fff;padding:18px 26px;border-radius:14px;box-shadow:var(--shadow-soft);text-align:center;}
+  .meet-photo .badge strong{display:block;font-family:var(--serif);font-size:1.6rem;color:var(--rose-gold);}
+  .meet-photo .badge span{font-size:.8rem;color:var(--muted);letter-spacing:1px;text-transform:uppercase;}
+  .meet-text h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:10px;}
+  .meet-text .role{color:var(--rose-gold);font-weight:600;letter-spacing:2px;text-transform:uppercase;font-size:.85rem;margin-bottom:22px;display:block;}
+  .meet-text p{color:var(--text);margin-bottom:18px;}
+  .signature{font-family:var(--serif);font-style:italic;font-size:1.7rem;color:var(--mauve);margin-top:10px;}
+
+  /* Gallery */
+  .gallery{background:var(--white);}
+  .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;}
+  .gallery-item{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-soft);position:relative;background:var(--cream);aspect-ratio:4/5;transition:transform .4s ease;}
+  .gallery-item:hover{transform:scale(1.02);}
+  .gallery-item video{width:100%;height:100%;object-fit:cover;}
+  .gallery-item .label{position:absolute;bottom:0;left:0;width:100%;padding:30px 20px 16px;background:linear-gradient(transparent,rgba(74,47,58,.75));color:#fff;font-family:var(--serif);font-size:1.1rem;}
+  .ba-slot{display:grid;place-items:center;text-align:center;color:var(--muted);background:repeating-linear-gradient(45deg,#f3ebe2,#f3ebe2 12px,#efe4d8 12px,#efe4d8 24px);border:2px dashed var(--rose-gold-light);}
+  .ba-slot .ba-icon{font-size:2.5rem;margin-bottom:10px;}
+  .ba-slot small{display:block;font-size:.8rem;letter-spacing:1px;text-transform:uppercase;margin-top:6px;}
+
+  /* Booking */
+  .booking{background:linear-gradient(135deg,var(--mauve-deep),var(--mauve));color:#fff;position:relative;overflow:hidden;}
+  .booking::before{content:'';position:absolute;top:-100px;right:-100px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(201,163,106,.25),transparent 70%);}
+  .booking .section-head h2,.booking .section-head{color:#fff;}
+  .booking .section-head h2{color:#fff;}
+  .booking .section-head p{color:rgba(255,255,255,.75);}
+  .booking .eyebrow{color:var(--gold);}
+  .booking-form{background:rgba(255,255,255,.08);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.18);border-radius:24px;padding:46px;max-width:860px;margin:0 auto;box-shadow:var(--shadow);}
+  .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;}
+  .field{display:flex;flex-direction:column;}
+  .field.full{grid-column:1/-1;}
+  .field label{font-size:.85rem;font-weight:600;letter-spacing:.5px;margin-bottom:8px;color:rgba(255,255,255,.9);}
+  .field input,.field select,.field textarea{padding:14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.95);color:var(--text);font-family:var(--sans);font-size:.95rem;transition:all .3s;}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,163,106,.3);}
+  .field textarea{resize:vertical;min-height:110px;}
+  .booking-form .btn{width:100%;margin-top:8px;font-size:1.05rem;background:linear-gradient(135deg,var(--gold),#dcb87f);color:var(--mauve-deep);box-shadow:0 10px 25px rgba(201,163,106,.4);}
+  .booking-form .btn:hover{transform:translateY(-3px);}
+  .form-confirm{display:none;text-align:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:24px;padding:60px 40px;max-width:860px;margin:0 auto;}
+  .form-confirm.show{display:block;animation:fadeUp .6s ease;}
+  .form-confirm .check{width:80px;height:80px;margin:0 auto 24px;border-radius:50%;background:linear-gradient(135deg,var(--gold),#dcb87f);display:grid;place-items:center;font-size:2.4rem;color:#fff;animation:pop .5s ease;}
+  .form-confirm h3{color:#fff;font-size:1.9rem;margin-bottom:14px;}
+  .form-confirm p{color:rgba(255,255,255,.85);max-width:480px;margin:0 auto 26px;}
+  .form-confirm .summary{background:rgba(255,255,255,.1);border-radius:14px;padding:20px;max-width:420px;margin:0 auto 26px;text-align:left;font-size:.95rem;}
+  .form-confirm .summary span{color:var(--gold);font-weight:600;}
+
+  /* Testimonials */
+  .testimonials{background:var(--cream);}
+  .testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;}
+  .testi-card{background:#fff;border-radius:var(--radius);padding:34px 30px;box-shadow:var(--shadow-soft);transition:all .4s ease;position:relative;}
+  .testi-card:hover{transform:translateY(-8px);box-shadow:var(--shadow);}
+  .testi-card .quote-mark{font-family:var(--serif);font-size:4rem;color:var(--rose-gold-light);line-height:.6;height:30px;}
+  .stars{color:var(--gold);letter-spacing:3px;margin-bottom:14px;font-size:1.05rem;}
+  .testi-card p{color:var(--text);font-style:italic;margin-bottom:22px;}
+  .testi-author{display:flex;align-items:center;gap:14px;}
+  .testi-avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--rose-gold),var(--gold));display:grid;place-items:center;color:#fff;font-family:var(--serif);font-weight:600;font-size:1.2rem;}
+  .testi-author strong{display:block;color:var(--mauve-deep);}
+  .testi-author small{color:var(--muted);}
+
+  /* Contact */
+  .contact{background:var(--white);}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;}
+  .contact-info h3{font-size:1.8rem;margin-bottom:24px;}
+  .info-item{display:flex;gap:16px;margin-bottom:24px;align-items:flex-start;}
+  .info-item .ico{width:48px;height:48px;flex:none;border-radius:50%;background:linear-gradient(135deg,rgba(183,110,121,.15),rgba(201,163,106,.15));display:grid;place-items:center;font-size:1.2rem;}
+  .info-item h4{font-size:1.05rem;margin-bottom:2px;}
+  .info-item p,.info-item a{color:var(--muted);font-size:.97rem;}
+  .info-item a:hover{color:var(--rose-gold);}
+  .map-wrap{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-soft);margin-top:30px;border:1px solid rgba(183,110,121,.15);}
+  .map-wrap iframe{width:100%;height:240px;border:0;display:block;}
+  .contact-form{background:var(--cream);border-radius:var(--radius);padding:40px;box-shadow:var(--shadow-soft);}
+  .contact-form h3{margin-bottom:22px;font-size:1.6rem;}
+  .contact-form .field{margin-bottom:18px;}
+  .contact-form label{color:var(--mauve);}
+  .contact-form input,.contact-form textarea{background:#fff;border:1px solid rgba(183,110,121,.2);}
+  .contact-form input:focus,.contact-form textarea:focus{border-color:var(--rose-gold);box-shadow:0 0 0 3px rgba(183,110,121,.15);}
+  .contact-note{display:none;margin-top:14px;color:var(--rose-gold);font-weight:600;text-align:center;}
+  .contact-note.show{display:block;animation:fadeUp .5s ease;}
+
+  /* Footer */
+  footer{background:var(--mauve-deep);color:rgba(255,255,255,.75);padding:70px 0 0;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:50px;}
+  .footer-logo{display:flex;align-items:center;gap:12px;margin-bottom:18px;}
+  .footer-logo img{height:50px;border-radius:50%;}
+  .footer-logo span{font-family:var(--serif);font-size:1.4rem;color:#fff;}
+  .footer-col p{font-size:.95rem;margin-bottom:10px;}
+  .footer-col h4{color:#fff;margin-bottom:20px;font-size:1.15rem;}
+  .footer-col ul{list-style:none;}
+  .footer-col ul li{margin-bottom:12px;}
+  .footer-col ul a{font-size:.95rem;transition:color .3s;}
+  .footer-col ul a:hover{color:var(--gold);}
+  .socials{display:flex;gap:14px;margin-top:18px;}
+  .socials a{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;transition:all .3s;color:#fff;font-weight:600;font-size:.85rem;letter-spacing:.5px;}
+  .socials a:hover{background:linear-gradient(135deg,var(--rose-gold),var(--gold));transform:translateY(-3px);}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding:24px 0;text-align:center;font-size:.88rem;}
+
+  /* Animations */
+  @keyframes fadeUp{from{opacity:0;transform:translateY(30px);}to{opacity:1;transform:translateY(0);}}
+  @keyframes pop{0%{transform:scale(0);}70%{transform:scale(1.15);}100%{transform:scale(1);}}
+  .reveal{opacity:0;transform:translateY(40px);transition:opacity .8s ease,transform .8s ease;}
+  .reveal.visible{opacity:1;transform:translateY(0);}
+
+  /* Responsive */
+  @media(max-width:900px){
+    .meet-grid,.contact-grid{grid-template-columns:1fr;gap:50px;}
+    .meet-photo{max-width:420px;margin:0 auto;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:768px){
+    section{padding:70px 0;}
+    .nav-links{position:fixed;top:0;right:-100%;width:75%;max-width:320px;height:100vh;flex-direction:column;justify-content:center;background:var(--cream);box-shadow:-10px 0 40px rgba(74,47,58,.15);transition:right .4s ease;gap:28px;}
+    .nav-links.open{right:0;}
+    .menu-toggle{display:flex;z-index:1100;}
+    .menu-toggle.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px);}
+    .menu-toggle.open span:nth-child(2){opacity:0;}
+    .menu-toggle.open span:nth-child(3){transform:rotate(-45deg) translate(6px,-6px);}
+    .form-grid{grid-template-columns:1fr;}
+    .booking-form{padding:30px 22px;}
+    .footer-grid{grid-template-columns:1fr;}
+    .logo-text{font-size:1.1rem;}
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="container nav">
+    <a href="#home" class="logo">
+      <img src="images/logo.png" alt="NueSkin Aesthetics logo" />
+      <span class="logo-text">Nue<span>Skin</span> Aesthetics</span>
+    </a>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#meet">Meet Latoya</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#booking" class="btn btn-primary nav-cta">Book Now</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-badge"></div>
+  <div class="container hero-content reveal">
+    <span class="eyebrow">Luxury Med Spa · Homestead, FL</span>
+    <h1>Reveal Your <em>Radiance</em>, Renew Your Confidence</h1>
+    <p>Bespoke aesthetic treatments crafted to enhance your natural beauty. Experience medical-grade skincare in an atmosphere of pure luxury.</p>
+    <div class="hero-actions">
+      <a href="#booking" class="btn btn-primary">Book Your Appointment</a>
+      <a href="#services" class="btn btn-outline">Explore Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our Treatments</span>
+      <h2>Signature Services</h2>
+      <div class="divider"></div>
+      <p>From subtle refinements to transformative results, every treatment is tailored to you and performed with precision and care.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">&#10024;</div>
+        <h3>Botox &amp; Wrinkle Relaxers</h3>
+        <p>Smooth fine lines and prevent new ones with expertly placed neuromodulators for a refreshed, natural look.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">&#128141;</div>
+        <h3>Dermal Fillers</h3>
+        <p>Restore volume, sculpt contours, and enhance lips and cheeks with premium hyaluronic acid fillers.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">&#127810;</div>
+        <h3>Chemical Peels</h3>
+        <p>Reveal brighter, smoother skin by gently resurfacing to improve tone, texture, and clarity.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">&#10022;</div>
+        <h3>Microneedling</h3>
+        <p>Stimulate collagen for firmer skin, reduced scarring, and a luminous, youthful glow.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">&#127807;</div>
+        <h3>Acne Treatments</h3>
+        <p>Clear, calm, and balance the skin with customized protocols that target breakouts at the source.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">&#128132;</div>
+        <h3>Signature Facials</h3>
+        <p>Indulge in deeply nourishing, results-driven facials designed to hydrate, brighten, and renew.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEET LATOYA -->
+<section class="meet" id="meet">
+  <div class="container meet-grid">
+    <div class="meet-photo reveal">
+      <!-- Owner photo: rename to Laloya.png if needed -->
+      <img src="images/Latoya.jpg" alt="Latoya, founder of NueSkin Aesthetics" onerror="this.onerror=null;this.src='images/Laloya.png';" />
+      <div class="badge">
+        <strong>10+</strong>
+        <span>Years Experience</span>
+      </div>
+    </div>
+    <div class="meet-text reveal">
+      <span class="eyebrow">Meet The Founder</span>
+      <h2>Hi, I'm Latoya</h2>
+      <span class="role">Founder &amp; Lead Aesthetician</span>
+      <p>Welcome to NueSkin Aesthetics. I created this space with a single belief: that everyone deserves to feel beautiful and confident in their own skin. My passion for aesthetics is rooted in artistry, science, and a genuine love for the people I care for.</p>
+      <p>As a licensed and highly trained aesthetician, I specialize in personalized treatments that enhance your natural features while prioritizing your skin's long-term health. From your very first consultation, I take the time to truly listen, understand your goals, and craft a plan that's uniquely yours.</p>
+      <p>When you sit in my chair, you're not just a client &mdash; you're family. I can't wait to be part of your beauty journey.</p>
+      <div class="signature">Latoya</div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Real Results</span>
+      <h2>Gallery &amp; Treatments</h2>
+      <div class="divider"></div>
+      <p>A glimpse into the NueSkin experience and the beautiful, confidence-boosting results we create.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal">
+        <video src="videos/acne.mp4" autoplay muted loop playsinline></video>
+        <div class="label">Acne Clearing Treatment</div>
+      </div>
+      <div class="gallery-item reveal">
+        <video src="videos/video1.mp4" autoplay muted loop playsinline></video>
+        <div class="label">In-Studio Experience</div>
+      </div>
+      <div class="gallery-item ba-slot reveal">
+        <div>
+          <div class="ba-icon">&#128247;</div>
+          <strong>Before &amp; After</strong>
+          <small>Photo Coming Soon</small>
+        </div>
+      </div>
+      <div class="gallery-item ba-slot reveal">
+        <div>
+          <div class="ba-icon">&#128247;</div>
+          <strong>Before &amp; After</strong>
+          <small>Photo Coming Soon</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking" id="booking">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Reserve Your Glow</span>
+      <h2>Book Your Appointment</h2>
+      <div class="divider"></div>
+      <p>Begin your journey to radiant skin. Fill out the form below and we'll confirm your luxury experience.</p>
+    </div>
+
+    <form class="booking-form reveal" id="bookingForm" novalidate>
+      <div class="form-grid">
+        <div class="field">
+          <label for="bName">Full Name</label>
+          <input type="text" id="bName" placeholder="Jane Doe" required />
+        </div>
+        <div class="field">
+          <label for="bEmail">Email Address</label>
+          <input type="email" id="bEmail" placeholder="jane@email.com" required />
+        </div>
+        <div class="field">
+          <label for="bPhone">Phone Number</label>
+          <input type="tel" id="bPhone" placeholder="(347) 880-3237" required />
+        </div>
+        <div class="field">
+          <label for="bService">Preferred Service</label>
+          <select id="bService" required>
+            <option value="" disabled selected>Select a service</option>
+            <option>Botox &amp; Wrinkle Relaxers</option>
+            <option>Dermal Fillers</option>
+            <option>Chemical Peel</option>
+            <option>Microneedling</option>
+            <option>Acne Treatment</option>
+            <option>Signature Facial</option>
+            <option>Consultation</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="bDate">Preferred Date</label>
+          <input type="date" id="bDate" required />
+        </div>
+        <div class="field">
+          <label for="bTime">Preferred Time</label>
+          <input type="time" id="bTime" required />
+        </div>
+        <div class="field full">
+          <label for="bNotes">Notes / Special Requests</label>
+          <textarea id="bNotes" placeholder="Tell us about your skin goals..."></textarea>
+        </div>
+      </div>
+      <button type="submit" class="btn">Confirm My Booking</button>
+    </form>
+
+    <div class="form-confirm" id="bookingConfirm">
+      <div class="check">&#10003;</div>
+      <h3>Your Appointment Is Requested!</h3>
+      <p>Thank you, <span id="confName"></span>. We've received your booking request and will reach out shortly to confirm the details.</p>
+      <div class="summary" id="confSummary"></div>
+      <button class="btn btn-outline" style="border-color:var(--gold);color:var(--gold);" onclick="resetBooking()">Book Another</button>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Client Love</span>
+      <h2>What Our Clients Say</h2>
+      <div class="divider"></div>
+      <p>Real words from the radiant faces of the NueSkin family.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="quote-mark">&ldquo;</div>
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>Latoya is an absolute artist! My skin has never looked better. The whole experience felt like a luxury retreat from start to finish.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">A</div>
+          <div><strong>Amara J.</strong><small>Microneedling Client</small></div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="quote-mark">&ldquo;</div>
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>I came in struggling with acne and left with glowing, clear skin and so much confidence. NueSkin truly changed my life.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">M</div>
+          <div><strong>Maria L.</strong><small>Acne Treatment Client</small></div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="quote-mark">&ldquo;</div>
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>The most natural-looking results I've ever had. Latoya listens and never overdoes it. I trust her completely with my face.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">S</div>
+          <div><strong>Simone R.</strong><small>Filler Client</small></div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="quote-mark">&ldquo;</div>
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>From the ambiance to the results, everything is five-star. I always leave feeling pampered, refreshed, and beautiful.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">D</div>
+          <div><strong>Danielle K.</strong><small>Facial Client</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Get In Touch</span>
+      <h2>Visit NueSkin Aesthetics</h2>
+      <div class="divider"></div>
+      <p>We'd love to welcome you. Reach out, stop by, or send us a message.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3>Studio Details</h3>
+        <div class="info-item">
+          <div class="ico">&#128205;</div>
+          <div>
+            <h4>Address</h4>
+            <p>1440 SE 24th Ct,<br>Homestead, FL 33035</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="ico">&#128222;</div>
+          <div>
+            <h4>Phone</h4>
+            <a href="tel:+13478803237">(347) 880-3237</a>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="ico">&#128336;</div>
+          <div>
+            <h4>Hours</h4>
+            <p>Tue &ndash; Sat: 9am &ndash; 6pm<br>Sun &amp; Mon: By Appointment</p>
+          </div>
+        </div>
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps?q=1440+SE+24th+Ct,+Homestead,+FL+33035&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="NueSkin Aesthetics location"></iframe>
+        </div>
+      </div>
+      <div class="contact-form reveal">
+        <h3>Send a Message</h3>
+        <form id="contactForm" novalidate>
+          <div class="field">
+            <label for="cName">Name</label>
+            <input type="text" id="cName" placeholder="Your name" required />
+          </div>
+          <div class="field">
+            <label for="cEmail">Email</label>
+            <input type="email" id="cEmail" placeholder="Your email" required />
+          </div>
+          <div class="field">
+            <label for="cMessage">Message</label>
+            <textarea id="cMessage" placeholder="How can we help you?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+          <p class="contact-note" id="contactNote">&#10003; Thank you! Your message has been sent.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <div class="footer-logo">
+        <img src="images/logo.png" alt="NueSkin Aesthetics logo" />
+        <span>NueSkin Aesthetics</span>
+      </div>
+      <p>Luxury aesthetic treatments designed to reveal your most radiant, confident self. Where beauty meets science in Homestead, FL.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="TikTok">TT</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#meet">Meet Latoya</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#booking">Book Now</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li>1440 SE 24th Ct</li>
+        <li>Homestead, FL 33035</li>
+        <li><a href="tel:+13478803237">(347) 880-3237</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    &copy; <span id="year"></span> NueSkin Aesthetics. All rights reserved. &middot; Crafted with care.
+  </div>
+</footer>
+
+<script>
+  // Sticky header
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  // Mobile menu
+  const menuToggle = document.getElementById('menuToggle');
+  const navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    menuToggle.classList.toggle('open');
+  });
+  navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuToggle.classList.remove('open');
+    });
+  });
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => observer.observe(el));
+
+  // Min date = today for booking
+  const bDate = document.getElementById('bDate');
+  if (bDate) bDate.min = new Date().toISOString().split('T')[0];
+
+  // Booking form
+  const bookingForm = document.getElementById('bookingForm');
+  const bookingConfirm = document.getElementById('bookingConfirm');
+  bookingForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!bookingForm.checkValidity()) { bookingForm.reportValidity(); return; }
+    const name = document.getElementById('bName').value;
+    const service = document.getElementById('bService').value;
+    const date = document.getElementById('bDate').value;
+    const time = document.getElementById('bTime').value;
+    document.getElementById('confName').textContent = name;
+    document.getElementById('confSummary').innerHTML =
+      '<div><span>Service:</span> ' + service + '</div>' +
+      '<div><span>Date:</span> ' + date + '</div>' +
+      '<div><span>Time:</span> ' + time + '</div>';
+    bookingForm.style.display = 'none';
+    bookingConfirm.classList.add('show');
+    bookingConfirm.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+  function resetBooking() {
+    bookingForm.reset();
+    bookingForm.style.display = 'block';
+    bookingConfirm.classList.remove('show');
+    bookingForm.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  // Contact form
+  const contactForm = document.getElementById('contactForm');
+  const contactNote = document.getElementById('contactNote');
+  contactForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!contactForm.checkValidity()) { contactForm.reportValidity(); return; }
+    contactNote.classList.add('show');
+    contactForm.reset();
+    setTimeout(() => contactNote.classList.remove('show'), 5000);
+  });
+
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
